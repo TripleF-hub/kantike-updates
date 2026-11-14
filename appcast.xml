@@ -1,8 +1,14 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Kantike</title>
-        <description>Mises à jour de Kantike</description>
-        <language>fr</language>
+        <item>
+            <title>1.28</title>
+            <pubDate>Sun, 15 Nov 2026 00:07:56 +0100</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.28</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike-1.28.dmg" length="4702318" type="application/octet-stream" sparkle:edSignature="u8O9/aHPLfuf/KHTUyY7cnbrKzS6tGl30H4ijxeY16KtU0kew5GE0wAZXhgUeFn61Zpb6ZKZF2YsHkLZDip3AA=="/>
+        </item>
     </channel>
 </rss>
