@@ -3,12 +3,23 @@
     <channel>
         <title>Kantike</title>
         <item>
-            <title>1.29</title>
-            <pubDate>Sun, 15 Nov 2026 19:46:06 +0100</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.29</sparkle:shortVersionString>
+            <title>1.30</title>
+            <pubDate>Thu, 26 Nov 2026 23:54:44 +0100</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.30</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike-1.29.dmg" length="4307999" type="application/octet-stream" sparkle:edSignature="73B8Y2qaZxgEfLasgUXcd6LOnwV81hQvXgbS0sg9s4vsYWVmfXeYAQUt0QatahcgBl66W4Sg8TCWRyB3wv3sCw=="/>
+            <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike-1.30.dmg" length="33068665" type="application/octet-stream" sparkle:edSignature="k2RZPLWvZ+fYJDlL10fnjGGmmZQhHs/1Pepu/6lXzNypAO4tnTBz4E7fI0Os4K0Cmj0LUK20/CvXR47TfHIJAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike5-3.delta" sparkle:deltaFrom="3" length="23727022" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VbxDaq964phNfSgp+MWEfS2N7I+A2nxW1Q3zSpLpf81fHM45vwRW24aQpP8jieOesNsumaCeGNpvquwNeenaAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.28</title>
+            <pubDate>Sun, 15 Nov 2026 00:07:56 +0100</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.28</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike-1.28.dmg" length="4702318" type="application/octet-stream" sparkle:edSignature="u8O9/aHPLfuf/KHTUyY7cnbrKzS6tGl30H4ijxeY16KtU0kew5GE0wAZXhgUeFn61Zpb6ZKZF2YsHkLZDip3AA=="/>
         </item>
     </channel>
 </rss>
