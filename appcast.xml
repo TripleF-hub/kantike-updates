@@ -3,6 +3,21 @@
     <channel>
         <title>Kantike</title>
         <item>
+            <title>1.33</title>
+            <pubDate>Wed, 02 Dec 2026 18:50:32 +0100</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.33</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://triplef-hub.github.io/kantike-updates/Kantike-1.33.html</sparkle:releaseNotesLink>
+            <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike-1.33.dmg" length="38213540" type="application/octet-stream" sparkle:edSignature="P/RirTlnkJCvjcJhW1n7ZpDCDvEr9ceVS8AH8CjR89aFzeruyEqtWhn47yuknos9GAqyUYDgHVMsFSGHokYdDg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike8-7.delta" sparkle:deltaFrom="7" length="2737098" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Fm6Q7hAFzMA4R2G2rSdEOSXWU6LOkejaLHPWMlIXOo6DZKNc5ox/HPHf/6swalJWHyPbIP69/uyvNaaknbpHDg=="/>
+                <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike8-6.delta" sparkle:deltaFrom="6" length="4367838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="YHJOxKtIvTTXnCpXWYg5TC34y+ZJhXLMQIUYhCo1I1vaaQ30dB7lkj1UQjN9JjhuWFXp3nxTsFbZSV4E2swgCw=="/>
+                <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike8-5.delta" sparkle:deltaFrom="5" length="8434754" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RAWPe70Vt9JxaUVGcVdM807xwewx153OfoX1qHRJL00iHwc+kQGpoZ3v5ifFI0A0JF+woZFH53KJ7hI7iBREAg=="/>
+                <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike8-3.delta" sparkle:deltaFrom="3" length="28376738" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SieO5Eo+4s1nJeLy5ALrT8wIcNWDdAw7iupd7hGuicICDDSYQm0lt+7+epLTMWE4fMiSniQipFKM0oHDJINWCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.32</title>
             <pubDate>Wed, 02 Dec 2026 12:07:06 +0100</pubDate>
             <sparkle:version>7</sparkle:version>
@@ -28,17 +43,6 @@
                 <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike6-3.delta" sparkle:deltaFrom="3" length="28025870" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fk+D8eQe9ZvBcNg9BhLhT0a1ulJSEnVl0BCRt39SGsHO7lwW0inyrkbM8GWyAn1eEBKsymLQKJLsLNQvTzZcDw=="/>
             </sparkle:deltas>
             <sparkle:releaseNotesLink>https://triplef-hub.github.io/kantike-updates/Kantike-1.31.html</sparkle:releaseNotesLink>
-        </item>
-        <item>
-            <title>1.30</title>
-            <pubDate>Thu, 26 Nov 2026 23:54:44 +0100</pubDate>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>1.30</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike-1.30.dmg" length="33068665" type="application/octet-stream" sparkle:edSignature="k2RZPLWvZ+fYJDlL10fnjGGmmZQhHs/1Pepu/6lXzNypAO4tnTBz4E7fI0Os4K0Cmj0LUK20/CvXR47TfHIJAA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike5-3.delta" sparkle:deltaFrom="3" length="23727022" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VbxDaq964phNfSgp+MWEfS2N7I+A2nxW1Q3zSpLpf81fHM45vwRW24aQpP8jieOesNsumaCeGNpvquwNeenaAQ=="/>
-            </sparkle:deltas>
         </item>
     </channel>
 </rss>
