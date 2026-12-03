@@ -3,6 +3,22 @@
     <channel>
         <title>Kantike</title>
         <item>
+            <title>1.34</title>
+            <pubDate>Thu, 03 Dec 2026 23:03:35 +0100</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.34</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://triplef-hub.github.io/kantike-updates/Kantike-1.34.html</sparkle:releaseNotesLink>
+            <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike-1.34.dmg" length="38243990" type="application/octet-stream" sparkle:edSignature="b+B5Ua6EkH4lz9epYV+3vFqpodH6knybLg1dUv8BBBYm486wFOExGe9egvbRObCCyXafyULaulqz61DGPPR4DQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike10-9.delta" sparkle:deltaFrom="9" length="3425802" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="r2g7xjTe3sT/FJHOCGO2uKc806ljsyWJTLd8qgxz/rP2Svzp/klJDW6tvsNeOaCx0v2wovjRxzeUdDqOWoFSDw=="/>
+                <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike10-7.delta" sparkle:deltaFrom="7" length="3622946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RMFYKjUZcU9THgI36Owlp4ocDOTTXhvJHurjLbA1u+rqH/ANpPb2sh8qwhQuq7FM3fD2h5iKRc6sAd5Y8h1JBg=="/>
+                <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike10-6.delta" sparkle:deltaFrom="6" length="4527166" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HIAbCd4Xs4Qt8ao4ril7wJJac2pNk2ZnJh/wWvVd3rsBENoMEciadeV/SzlxmB1sJwv36M+nOdeMQaYN7BGhAQ=="/>
+                <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike10-5.delta" sparkle:deltaFrom="5" length="8539942" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6Ael1WlcftDKGw7nepFtMYG1Ttl+0uhBxb9jmZL/PVFq3+1LMcfpCjTvq6USOxtfwT5cHIprfWf1erUp54nxBA=="/>
+                <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike10-3.delta" sparkle:deltaFrom="3" length="28408626" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fhH0VAJGybMXn9XIyGiRyvncdu4AwtnwxB2BdEuSER0yLwknEiOr+pi71CcvSvIAaHMWsxDN7SP0uTfG5UMRDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.33</title>
             <pubDate>Wed, 02 Dec 2026 18:50:32 +0100</pubDate>
             <sparkle:version>9</sparkle:version>
@@ -31,20 +47,6 @@
                 <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike8-5.delta" sparkle:deltaFrom="5" length="8434754" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RAWPe70Vt9JxaUVGcVdM807xwewx153OfoX1qHRJL00iHwc+kQGpoZ3v5ifFI0A0JF+woZFH53KJ7hI7iBREAg=="/>
                 <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike8-3.delta" sparkle:deltaFrom="3" length="28376738" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SieO5Eo+4s1nJeLy5ALrT8wIcNWDdAw7iupd7hGuicICDDSYQm0lt+7+epLTMWE4fMiSniQipFKM0oHDJINWCA=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.32</title>
-            <pubDate>Wed, 02 Dec 2026 12:07:06 +0100</pubDate>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>1.32</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike-1.32.dmg" length="38205128" type="application/octet-stream" sparkle:edSignature="yTVgR4rZ9M8YuKRel+H1RWMLzxNFaLZUIhRgGNroNfofCxgiHgUYFj1HiJuqJdbgmdHGzUr3P1LxjdCDFzzmAQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike7-6.delta" sparkle:deltaFrom="6" length="4304190" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+L/9Mts+XGJKRXaR0MTt/7pM/rhngrgQpPh2M4+Om/cGC+NuVALOTYjccCHko0/PFWSTPKJdORb3hytWm2ntCA=="/>
-                <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike7-5.delta" sparkle:deltaFrom="5" length="8452378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yBEdYHeh9SdVAk1MCagnRmN7cDGE0GlM9lzMNAdfquohGNsEkRtnqC/R0uXrhTXcgDrt3XHiTo2H8oAKSQrEDg=="/>
-                <enclosure url="https://triplef-hub.github.io/kantike-updates/Kantike7-3.delta" sparkle:deltaFrom="3" length="28360446" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Pmtmh0XxXmbxJqaDfLF0eEBvgsRcYOM4e2craioOgk6wnsWgCELcKcmFn6+vCN44JF5hFly7eUBjbEGsDAkjBQ=="/>
-            </sparkle:deltas>
-            <sparkle:releaseNotesLink>https://triplef-hub.github.io/kantike-updates/Kantike-1.32.html</sparkle:releaseNotesLink>
         </item>
     </channel>
 </rss>
